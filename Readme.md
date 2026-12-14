@@ -234,5 +234,3 @@ Computer Science Engineering Student | Exploring Generative AI, LLMs and AI Agen
 - GitHub: [kushalkumar-creator](https://github.com/kushalkumar-creator)
 
 ---
-
-⭐ If you find this project useful, consider giving it a star!
